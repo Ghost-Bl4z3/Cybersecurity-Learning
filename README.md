@@ -20,7 +20,6 @@ This repository serves as a practical showcase of my progression through offensi
 ## 🔬 Featured Highlights
 
 ### 📱 Mobile Application Security & Frida Labs
-### 📱 Mobile Application Security & Frida Labs
 Inside the mobile pentesting folder, you will find my notes and practical lab exercises exploring mobile app security. This section documents my hands-on practice with:
 * Decompiling Android applications to understand how they are built.
 * Exploring how apps use local native libraries and basic logic checks.
